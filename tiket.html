@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran &amp; Tiket — RuangKarya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-mark">
+        <span class="dot"></span>
+        RuangKarya<small>.id</small>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="jadwal.html">Jadwal</a></li>
+          <li><a href="tiket.html" class="is-active">Ambil Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section-block">
+    <div class="page-head">
+      <span class="eyebrow">Pendaftaran Peserta</span>
+      <h1>Pesan tiket workshop</h1>
+      <p>Pastikan membawa laptop dan sudah menyiapkan akun Figma gratis sebelum hari pelaksanaan.</p>
+    </div>
+
+    <div class="booking-layout">
+      <section class="panel-card">
+        <h2>Formulir Peserta</h2>
+        <form id="booking-form" novalidate>
+          <div class="input-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama lengkap peserta">
+            <small class="err-text" id="err-nama"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email Aktif (Untuk akses file latihan Figma)</label>
+            <input type="email" id="email" placeholder="nama@email.com">
+            <small class="err-text" id="err-email"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="telepon">Nomor WhatsApp</label>
+            <input type="tel" id="telepon" placeholder="0812xxxxxxxx">
+            <small class="err-text" id="err-telepon"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="pilih-workshop">Pilih Sesi Workshop</label>
+            <select id="pilih-workshop">
+              <option value="">— Pilih salah satu kelas —</option>
+            </select>
+            <small class="err-text" id="err-workshop"></small>
+          </div>
+
+          <div class="two-col">
+            <div class="input-group">
+              <label for="jenis-tiket">Kategori Tiket</label>
+              <select id="jenis-tiket">
+                <option value="Reguler">Reguler (Kelas + File Starter + E-Sertifikat)</option>
+                <option value="VIP">VIP (+Rp 100.000 • Modul Cetak + Review Portofolio)</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="jumlah-tiket">Jumlah Kursi</label>
+              <input type="number" id="jumlah-tiket" value="1" min="1" max="5">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="kode-promo">Kode Voucher (Opsional)</label>
+            <input type="text" id="kode-promo" placeholder="Ketik FIGMA20 untuk diskon 20%">
+          </div>
+
+          <div class="summary-bar">
+            <span>Total Pembayaran</span>
+            <strong id="total-harga">Rp 0</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Konfirmasi &amp; Cetak E-Tiket</button>
+        </form>
+      </section>
+
+      <aside class="panel-card">
+        <div class="panel-head-row">
+          <div>
+            <h2>E-Tiket Saya</h2>
+            <p class="muted-small">Tersimpan otomatis di penyimpanan browser.</p>
+          </div>
+          <button type="button" id="clear-tickets" class="btn-link-danger">Hapus Semua</button>
+        </div>
+
+        <div id="ticket-list" class="ticket-stack"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>RuangKarya</strong> — Workshop Desain Grafis &amp; UI Prototyping</p>
+      <p class="footer-note">Project UAS Pemrograman Web 1 • HTML5, CSS, JS &amp; jQuery</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

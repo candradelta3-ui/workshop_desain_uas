@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RuangKarya — Workshop Desain Grafis &amp; UI Prototyping Figma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-mark">
+        <span class="dot"></span>
+        RuangKarya<small>.id</small>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="is-active">Beranda</a></li>
+          <li><a href="jadwal.html">Jadwal</a></li>
+          <li><a href="tiket.html" class="nav-cta">Ambil Tiket</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-editorial">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Figma Weekend Lab • Batch Ganjil</span>
+          <h1>Rancang antarmuka yang rapi dan prototipe interaktif di Figma.</h1>
+          <p class="hero-lead">
+            Sesi praktik langsung untuk desainer grafis dan pemula UI/UX—mulai dari aturan grid layar, komponen Auto Layout dengan Variants, hingga simulasi prototipe siap uji.
+          </p>
+          <div class="hero-actions">
+            <a href="tiket.html" class="btn btn-primary">Ambil Kursi Sekarang</a>
+            <a href="jadwal.html" class="btn btn-ghost">Lihat Jadwal Sesi</a>
+          </div>
+        </div>
+
+        <aside class="hero-card-stack" aria-label="Ringkasan program">
+          <div class="floating-note">
+            <span class="mini-label">Sesi Unggulan</span>
+            <strong>Dasar UI Design &amp; Prototyping Komponen di Figma</strong>
+            <p>Bawa pulang file UI Kit mini berisi tombol, kartu, form input, dan 3 layar prototipe mobile yang bisa diklik.</p>
+          </div>
+          <div class="floating-stat">
+            <div>
+              <span class="stat-num">4 Sesi</span>
+              <span class="stat-desc">Materi terstruktur dari dasar</span>
+            </div>
+            <div class="divider-v"></div>
+            <div>
+              <span class="stat-num">Maks. 30</span>
+              <span class="stat-desc">Peserta per kelas agar kondusif</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container section-block">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">Daftar Kelas</span>
+          <h2>Pilihan workshop Figma yang dibuka</h2>
+        </div>
+        <p class="section-sub">Klik <strong>Materi Kelas</strong> untuk melihat topik per sesi, mentor, dan sisa kursi.</p>
+      </div>
+
+      <div id="workshop-list" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <!-- Modal Detail & Silabus Kelas (Digerakkan via jQuery) -->
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="Tutup">&times;</button>
+      <span class="tag-pill" id="modal-category">Kategori</span>
+      <h3 id="modal-title">Judul Kelas</h3>
+      <p id="modal-desc" class="modal-body-text"></p>
+
+      <div class="syllabus-box">
+        <span class="mini-label">Materi yang Dipelajari</span>
+        <ul id="modal-syllabus" class="syllabus-list"></ul>
+      </div>
+
+      <dl class="meta-list">
+        <div>
+          <dt>Pemateri</dt>
+          <dd id="modal-speaker"></dd>
+        </div>
+        <div>
+          <dt>Waktu</dt>
+          <dd id="modal-date"></dd>
+        </div>
+        <div>
+          <dt>Lokasi</dt>
+          <dd id="modal-location"></dd>
+        </div>
+        <div>
+          <dt>Sisa Kuota</dt>
+          <dd><span id="modal-quota"></span> kursi</dd>
+        </div>
+        <div>
+          <dt>Tiket Reguler</dt>
+          <dd id="modal-price" class="highlight-price"></dd>
+        </div>
+      </dl>
+
+      <a href="tiket.html" class="btn btn-primary btn-block">Lanjut Pesan Tiket</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>RuangKarya</strong> — Workshop Desain Grafis &amp; UI Prototyping</p>
+      <p class="footer-note">Project UAS Pemrograman Web 1 • HTML5, CSS, JS &amp; jQuery</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
