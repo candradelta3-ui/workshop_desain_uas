@@ -1,0 +1,42 @@
+# RuangKarya.id — Workshop Desain Grafis & UI Prototyping Figma
+
+Website informasi dan pendaftaran workshop desain UI/UX serta *prototyping* menggunakan Figma. Proyek ini dibuat sebagai tugas akhir (**Project UAS Pemrograman Web 1**) dengan menerapkan HTML5, CSS3, JavaScript (ES6+), dan jQuery.
+
+---
+
+## Fitur Utama
+
+1. **Katalog Kelas & Modal Detail Materi (`index.html`)**
+   - Menampilkan daftar sesi workshop yang dibuka secara dinamis dari data JavaScript.
+   - Pop-up modal interaktif berbasis **jQuery** untuk melihat rincian topik materi kelas, pemateri, jadwal, lokasi, sisa kuota, dan harga tiket.
+2. **Jadwal & Filter Pencarian (`jadwal.html`)**
+   - Tabel jadwal pelaksanaan workshop lengkap.
+   - Fitur pencarian *real-time* berdasarkan judul kelas atau nama mentor, serta filter berdasarkan fokus kategori (*UI Design*, *Prototyping*, *Design System*).
+3. **Pemesanan & E-Tiket Otomatis (`tiket.html`)**
+   - Validasi formulir peserta (nama lengkap, format email, dan nomor WhatsApp).
+   - Kalkulasi harga otomatis berdasarkan kategori tiket (**Reguler** atau **VIP**), jumlah kursi, serta dukungan kode voucher diskon (`FIGMA20` untuk potongan 20%).
+   - Penyimpanan data e-tiket secara lokal di browser menggunakan `localStorage` lengkap dengan fitur cetak/hapus tiket.
+
+---
+
+## Daftar Sesi & Mentor
+
+| Kode | Topik Workshop | Kategori | Mentor |
+| :--- | :--- | :--- | :--- |
+| `FG-101` | Dasar UI Design & Prototyping Komponen di Figma | UI Design | **Nadia Omara**, Senior Product Designer |
+| `FG-102` | Membangun Design System & Token Warna | Design System | **Prilly Latuconsina**, Design System Lead |
+| `FG-103` | Micro-Interaction & Smart Animate di Figma | Prototyping | **Nayra Kartika Putri**, UI Motion Designer |
+| `FG-104` | Usability Testing & Handoff ke Developer | UI Design | **Basmalah**, UX Researcher |
+
+---
+
+## Struktur Folder
+
+```text
+workshop-desain/
+├── index.html      # Halaman utama & katalog kelas
+├── jadwal.html     # Halaman tabel jadwal & pencarian kelas
+├── tiket.html      # Halaman formulir pemesanan & daftar e-tiket
+├── style.css       # Styling responsif & variabel warna tema
+├── script.js       # Data workshop, logika filter, kalkulasi tiket & interaksi jQuery
+└── README.md       # Dokumentasi proyek
